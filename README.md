@@ -1,4 +1,7 @@
-# Calendar_Mod_v1.0 
+#Note: The submod here(https://www.reddit.com/r/MASFandom/comments/1p5ub1k/custom_dates_for_the_calendar_are_now_here_⁰⁰/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) is much better and is more intuitive than this one. Try it out first!
+
+
+# Calendar_Mod_v1.1
 Mod that allows you to add custom events to your Moni's calendar
 
 How to install:
